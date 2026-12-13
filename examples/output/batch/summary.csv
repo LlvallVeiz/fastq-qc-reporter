@@ -1,0 +1,3 @@
+file,reads,bases,mean_length,gc_percent,n_percent,mean_qual,pct_q20,pct_q30,duplication_percent,overall
+examples/sample.fastq,800,80000,100.000,41.797,0.174,29.498,99.176,50.032,3.625,WARN
+examples/sample_first100.fastq,100,10000,100.000,41.870,0.130,29.485,99.210,49.830,5.000,WARN

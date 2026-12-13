@@ -1,0 +1,11 @@
+Compare examples/sample_first100.fastq (A) vs examples/sample.fastq (B)
+  reads              A=   100.000 B=   800.000 diff=+700.000
+  mean_length        A=   100.000 bp B=   100.000 bp diff=+0.000 bp
+  gc_percent         A=    41.870% B=    41.797% diff=-0.072%
+  n_percent          A=     0.130% B=     0.174% diff=+0.044%
+  mean_qual          A=    29.485 B=    29.498 diff=+0.013
+  pct_q20            A=    99.210% B=    99.176% diff=-0.034%
+  pct_q30            A=    49.830% B=    50.032% diff=+0.203%
+  duplication        A=     5.000% B=     3.625% diff=-1.375%
+  overall            A=WARN B=WARN
+  module adapter_content          WARN -> PASS

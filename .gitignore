@@ -1,0 +1,6 @@
+*.fastq.gz
+!examples/*.fastq
+/fastq-qc
+*.test
+coverage.out
+__pycache__/
